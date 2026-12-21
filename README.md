@@ -1,4 +1,43 @@
-# Minecraft-in-godot
-a remade minecraft version using AI in the godot engine.
+# Minecraft in Godot
 
-currently (12/20/2026) it is in version 1.0 and its pretty early, you can talk about any bug you find bug in the issues tab.
+An independent, Minecraft-inspired voxel game project made with **Godot Engine**, with AI-assisted development.
+
+> **Project status:** Version 1.0 — early development. Features and systems may change as the project evolves.
+
+## About
+
+Minecraft in Godot is a learning and development project exploring how a block-based sandbox game can be recreated in the Godot Engine.
+
+The project is independently developed and is not an official Minecraft product.
+
+## Screenshots and gameplay
+
+Screenshots and gameplay footage will be added here as the project develops.
+
+## Getting started
+
+The project is still in an early stage. Setup and download instructions will be added when a stable public build is available.
+
+## Feedback and bug reports
+
+Found a bug or have an idea?
+
+- Check the [Issues](https://github.com/RATOZin/Minecraft-in-godot/issues) tab to see existing reports.
+- Open a new issue with a clear description of the problem.
+- Include the steps to reproduce it and screenshots when useful.
+
+Constructive feedback is welcome!
+
+## Development
+
+- **Engine:** Godot Engine
+- **Project type:** Minecraft-inspired voxel sandbox
+- **Development:** AI-assisted
+
+## Disclaimer
+
+This is an unofficial, fan-made project inspired by Minecraft. It is not affiliated with, endorsed by, or sponsored by Mojang Studios or Microsoft. Minecraft is a trademark of its respective owner. This project does not claim ownership of Minecraft or its original assets.
+
+---
+
+Made with Godot Engine.
