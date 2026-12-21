@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://cvcfbcc1jcndl"]
+
+[ext_resource type="Script" uid="uid://bl22hl4h5bo1t" path="res://scripts/world.gd" id="1_0wfyh"]
+[ext_resource type="Script" uid="uid://doh2v4skcci8b" path="res://scripts/player.gd" id="2_sugp2"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_jyhfs"]
+radius = 0.3
+height = 1.8
+
+[node name="World" type="Node3D" unique_id=1300416506]
+script = ExtResource("1_0wfyh")
+
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=939493090]
+transform = Transform3D(0.8253356, -0.44229966, 0.3509874, 0, 0.62161, 0.7833269, -0.5646425, -0.6465076, 0.51303685, 0, 0, 0)
+
+[node name="Player" type="CharacterBody3D" parent="." unique_id=452042346]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 30, 8)
+script = ExtResource("2_sugp2")
+
+[node name="Camera3D" type="Camera3D" parent="Player" unique_id=981014122]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Player" unique_id=1050812475]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("CapsuleShape3D_jyhfs")
