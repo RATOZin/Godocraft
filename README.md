@@ -3,6 +3,8 @@
 An independent, Minecraft-inspired voxel game project made with **Godot Engine**, with AI-assisted development.
 
 > **Project status:** Version 1.0 — early development. Features and systems may change as the project evolves.
+>
+> **Repository notice:** The files currently available in this GitHub repository correspond to **version 1.0**. They will not be updated until **version 1.3**.
 
 ## About
 
