@@ -1,18 +1,18 @@
-# Minecraft in Godot
+# Godocraft
 
 An independent, fan-made voxel sandbox project inspired by Minecraft, recreated from scratch in **Godot Engine**.
 
-Explore a block-based world, gather resources, build, craft and experiment with survival and creative gameplay. The project is a work in progress, and new systems and improvements are added as development continues.
+Explore a block-based world, gather resources, build, craft and experiment with survival and creative gameplay. Godocraft is a work in progress, with new systems and improvements being developed over time.
 
-## Play the game
+## Play Godocraft
 
-**[Visit Minecraft in Godot on itch.io](https://ratozo.itch.io/minecraft-in-godot)**
+**[Visit Godocraft on itch.io](https://ratozo.itch.io/minecraft-in-godot)**
 
-The itch.io page is the place to find the game page, available downloads and installation instructions.
+The itch.io page contains the available game download and installation instructions.
 
 ## Project status
 
-The project is under active development. Some features may be unfinished, change over time or contain bugs.
+Godocraft is under active development. Some features may be unfinished, change over time or contain bugs.
 
 > **Repository version notice:** The files currently available in this GitHub repository correspond to **version 1.0**. The repository will not be updated until **version 1.3**.
 
@@ -20,7 +20,7 @@ The project is under active development. Some features may be unfinished, change
 
 ## About
 
-Minecraft in Godot is a standalone fan-made project that explores how a block-based sandbox game can be recreated using the Godot Engine. It is developed independently and is not an official Minecraft release.
+Godocraft is a standalone fan-made project exploring how a block-based sandbox game can be recreated using the Godot Engine. It is developed independently and is not an official Minecraft release.
 
 ## Feedback and bug reports
 
@@ -40,7 +40,7 @@ Constructive feedback is welcome.
 
 ## Disclaimer
 
-Minecraft in Godot is an unofficial, fan-made project. It is not affiliated with, endorsed by, or sponsored by Mojang Studios or Microsoft. Minecraft and its related names, trademarks and assets belong to their respective owners.
+Godocraft is an unofficial, fan-made project. It is not affiliated with, endorsed by, or sponsored by Mojang Studios or Microsoft. Minecraft and its related names, trademarks and assets belong to their respective owners.
 
 ---
 
